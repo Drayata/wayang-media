@@ -12,36 +12,36 @@ export default function Portfolio() {
   const projects = [
     {
       title: "Aurora Nocturne",
-      category: "Commercial",
-      image: "/images/portfolio_commercial_1782889628354.png", // Generated image
+      category: "Komersial",
+      image: "https://images.unsplash.com/photo-1580870059868-fb36eb4407ab?q=80&w=2000&auto=format&fit=crop",
       colSpan: "md:col-span-2",
       rowSpan: "md:row-span-2",
     },
     {
       title: "Dubai Twilight",
-      category: "Aerial",
-      image: "/images/portfolio_aerial_1782889699326.png", // Generated image
+      category: "Udara",
+      image: "https://images.unsplash.com/photo-1512453979436-5a50ce845e2e?q=80&w=2000&auto=format&fit=crop",
       colSpan: "md:col-span-1",
       rowSpan: "md:row-span-1",
     },
     {
       title: "Neon Cyber",
-      category: "Music Video",
-      image: "/images/hero_fallback_1782889553166.png", // Reusing hero image for demo
+      category: "Video Musik",
+      image: "https://images.unsplash.com/photo-1561557944-6e7860d1a7eb?q=80&w=2000&auto=format&fit=crop",
       colSpan: "md:col-span-1",
       rowSpan: "md:row-span-1",
     },
     {
       title: "Tech Summit 2026",
-      category: "Corporate",
-      image: "/images/portfolio_commercial_1782889628354.png", // Reusing for layout demo
+      category: "Korporat",
+      image: "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?q=80&w=2000&auto=format&fit=crop",
       colSpan: "md:col-span-1",
       rowSpan: "md:row-span-1",
     },
     {
       title: "The Silent Peak",
-      category: "Documentary",
-      image: "/images/portfolio_aerial_1782889699326.png", // Reusing for layout demo
+      category: "Dokumenter",
+      image: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=2000&auto=format&fit=crop",
       colSpan: "md:col-span-1",
       rowSpan: "md:row-span-1",
     },
@@ -55,18 +55,18 @@ export default function Portfolio() {
             <div className="flex items-center mb-4">
               <div className="section-divider mr-4" />
               <span className="text-gold font-bold tracking-widest uppercase text-sm">
-                Selected Works
+                Karya Terpilih
               </span>
             </div>
             <h2 className="text-4xl md:text-5xl font-heading font-bold text-text-primary">
-              Our Visual <span className="text-gradient-gold">Masterpieces</span>
+              Portofolio <span className="text-gradient-gold">Terbaru Kami</span>
             </h2>
           </div>
           <a
             href="#"
             className="hidden md:flex items-center text-text-secondary hover:text-gold transition-colors font-semibold group mt-8 md:mt-0"
           >
-            View All Projects
+            Lihat Semua Proyek
             <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
           </a>
         </div>
@@ -77,7 +77,7 @@ export default function Portfolio() {
             {!isVideoPlaying ? (
               <>
                 <Image
-                  src="/images/portfolio_aerial_1782889699326.png"
+                  src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2070&auto=format&fit=crop"
                   alt="Wayang Media Showreel 2026"
                   fill
                   className="object-cover transition-transform duration-700 group-hover:scale-105 opacity-60"
@@ -86,7 +86,7 @@ export default function Portfolio() {
                   <button
                     onClick={() => setIsVideoPlaying(true)}
                     className="w-20 h-20 bg-gold/90 hover:bg-gold rounded-full flex items-center justify-center pl-1 transition-transform hover:scale-110 shadow-[0_0_30px_rgba(212,168,83,0.5)]"
-                    aria-label="Play Showreel"
+                    aria-label="Putar Showreel"
                   >
                     <Play className="w-8 h-8 text-background fill-current" />
                   </button>
@@ -95,13 +95,13 @@ export default function Portfolio() {
                   <h3 className="text-2xl font-heading font-bold text-white mb-2 drop-shadow-md">
                     Wayang Media Showreel 2026
                   </h3>
-                  <p className="text-white/80 font-medium drop-shadow-md">2 Minutes • 4K Cinematic</p>
+                  <p className="text-white/80 font-medium drop-shadow-md">2 Menit • 4K Sinematik</p>
                 </div>
               </>
             ) : (
               <iframe
                 className="absolute inset-0 w-full h-full"
-                src="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1&rel=0" // Placeholder YouTube link
+                src="https://www.youtube.com/embed/LXb3EKWsInQ?autoplay=1&rel=0" // Costa Rica 4K video as generic showcase
                 title="Wayang Media Showreel"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
@@ -143,7 +143,7 @@ export default function Portfolio() {
             href="#"
             className="flex md:hidden items-center justify-center text-gold hover:text-gold-light transition-colors font-semibold group mt-10"
           >
-            View All Projects
+            Lihat Semua Proyek
             <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
           </a>
         </div>

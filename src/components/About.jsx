@@ -7,10 +7,10 @@ export default function About() {
   const [ref, isInView] = useInView({ threshold: 0.2 });
 
   const stats = [
-    { label: "Projects Completed", value: "500+" },
-    { label: "Years Experience", value: "10+" },
-    { label: "Happy Clients", value: "300+" },
-    { label: "Industry Awards", value: "15" },
+    { label: "Proyek Selesai", value: "500+" },
+    { label: "Tahun Pengalaman", value: "10+" },
+    { label: "Klien Puas", value: "300+" },
+    { label: "Penghargaan Industri", value: "15" },
   ];
 
   return (
@@ -25,8 +25,8 @@ export default function About() {
           {/* Image Column */}
           <div className="relative aspect-[4/5] md:aspect-square w-full rounded-sm overflow-hidden group stagger-1">
             <Image
-              src="/images/portfolio_commercial_1782889628354.png" // Using the commercial portfolio image as placeholder
-              alt="Behind the scenes at Wayang Media"
+              src="https://images.unsplash.com/photo-1601506521937-0121a7fc2a6b?q=80&w=2071&auto=format&fit=crop"
+              alt="Di balik layar proses produksi Wayang Media"
               fill
               className="object-cover transition-transform duration-700 group-hover:scale-105"
             />
@@ -37,10 +37,10 @@ export default function About() {
             {/* Overlay badge */}
             <div className="absolute bottom-8 left-8 right-8 glass p-6 rounded-sm border-l-4 border-l-gold stagger-2">
               <p className="text-xl font-heading font-bold text-text-primary mb-1">
-                Visual Storytellers
+                Pencerita Visual
               </p>
               <p className="text-text-secondary text-sm">
-                Based in Indonesia, serving globally.
+                Berbasis di Indonesia, melayani secara global.
               </p>
             </div>
           </div>
@@ -50,20 +50,20 @@ export default function About() {
             <div className="flex items-center mb-4">
               <div className="section-divider mr-4" />
               <span className="text-gold font-bold tracking-widest uppercase text-sm">
-                About Wayang Media
+                Tentang Wayang Media
               </span>
             </div>
             
             <h2 className="text-4xl md:text-5xl font-heading font-bold text-text-primary leading-tight mb-8">
-              Where Traditional Storytelling Meets <span className="text-gradient-gold">Modern Technology</span>
+              Memadukan Seni Bercerita Tradisional dengan <span className="text-gradient-gold">Teknologi Visual Modern</span>
             </h2>
             
             <div className="space-y-6 text-lg text-text-secondary mb-12">
               <p>
-                The name "Wayang" honors our rich heritage of shadow puppet storytelling—one of the world's oldest forms of visual narrative. At Wayang Media, we carry this legacy forward into the digital age.
+                Nama "Wayang" mengadaptasi warisan penceritaan bayangan tradisional Nusantara yang kaya—salah satu bentuk narasi visual tertua di dunia. Di Wayang Media, kami membawa warisan ini ke era digital.
               </p>
               <p>
-                We don't just capture images; we craft immersive cinematic experiences. Combining state-of-the-art camera systems, heavy-lift drones, and masterful post-production, our team brings a premium cinematic quality to commercial shoots, corporate events, and documentary filmmaking.
+                Kami tidak hanya merekam gambar; kami menciptakan pengalaman sinematik yang mendalam. Dengan menggabungkan sistem kamera mutakhir, drone kelas berat, dan proses pasca-produksi yang detail, tim kami menghadirkan kualitas visual premium untuk iklan komersial, event korporat, hingga film dokumenter.
               </p>
             </div>
 

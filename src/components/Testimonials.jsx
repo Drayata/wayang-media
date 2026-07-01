@@ -10,21 +10,21 @@ export default function Testimonials() {
 
   const testimonials = [
     {
-      quote: "Wayang Media transformed our brand vision into a cinematic masterpiece. Their drone operation and attention to lighting details are unmatched in the industry. The final commercial exceeded all our expectations.",
+      quote: "Wayang Media mewujudkan visi brand kami menjadi karya sinematik yang luar biasa. Operasi drone dan perhatian mereka pada detail pencahayaan tidak ada tandingannya di industri ini. Hasil akhir komersial melebihi semua harapan kami.",
       author: "Sarah Jenkins",
       title: "CMO, Aurora Cosmetics",
       rating: 5,
     },
     {
-      quote: "Professional, creative, and technically brilliant. They handled our multi-day corporate summit with ease, delivering highlight reels that perfectly captured the energy and scale of the event.",
+      quote: "Profesional, kreatif, dan brilian secara teknis. Mereka menangani summit korporat multi-hari kami dengan mudah, memberikan video highlight yang dengan sempurna menangkap energi dan skala acara tersebut.",
       author: "Michael Chang",
-      title: "Director of Events, TechFlow Inc.",
+      title: "Direktur Acara, TechFlow Inc.",
       rating: 5,
     },
     {
-      quote: "The aerial cinematography provided by the Wayang team gave our real estate portfolio a premium edge. Their ability to tell a story through architecture and landscape is truly phenomenal.",
+      quote: "Sinematografi udara yang disediakan oleh tim Wayang memberikan portofolio real estat kami keunggulan premium. Kemampuan mereka menceritakan sebuah kisah melalui arsitektur dan lanskap benar-benar fenomenal.",
       author: "David Alamsyah",
-      title: "Lead Architect, Zenith Developments",
+      title: "Arsitek Utama, Zenith Developments",
       rating: 5,
     },
   ];
@@ -54,12 +54,12 @@ export default function Testimonials() {
             <div className="flex items-center mb-4">
               <div className="section-divider mr-4" />
               <span className="text-gold font-bold tracking-widest uppercase text-sm">
-                Client Stories
+                Cerita Klien
               </span>
               <div className="section-divider ml-4" />
             </div>
             <h2 className="text-4xl md:text-5xl font-heading font-bold text-text-primary">
-              Trusted by <span className="text-gradient-gold">Industry Leaders</span>
+              Apa Kata <span className="text-gradient-gold">Klien Kami</span>
             </h2>
           </div>
 
@@ -68,7 +68,7 @@ export default function Testimonials() {
             <Quote className="absolute -top-10 -left-6 md:-left-12 w-32 h-32 text-surface-hover opacity-50 z-0 pointer-events-none" />
 
             <div className="relative z-10 glass p-8 md:p-12 rounded-sm border-t-4 border-t-gold">
-              <div className="relative min-h-[200px] md:min-h-[160px]">
+              <div className="relative min-h-[250px] md:min-h-[160px]">
                 {testimonials.map((test, index) => (
                   <div
                     key={index}
@@ -106,7 +106,7 @@ export default function Testimonials() {
                       className={`h-2 transition-all duration-300 rounded-full ${
                         index === activeIndex ? "w-8 bg-gold" : "w-2 bg-border-light hover:bg-text-muted"
                       }`}
-                      aria-label={`Go to testimonial ${index + 1}`}
+                      aria-label={`Lihat testimoni ${index + 1}`}
                     />
                   ))}
                 </div>
@@ -115,14 +115,14 @@ export default function Testimonials() {
                   <button
                     onClick={prevTestimonial}
                     className="p-2 rounded-sm bg-surface border border-border hover:border-gold hover:text-gold transition-colors"
-                    aria-label="Previous testimonial"
+                    aria-label="Testimoni sebelumnya"
                   >
                     <ChevronLeft className="w-5 h-5" />
                   </button>
                   <button
                     onClick={nextTestimonial}
                     className="p-2 rounded-sm bg-surface border border-border hover:border-gold hover:text-gold transition-colors"
-                    aria-label="Next testimonial"
+                    aria-label="Testimoni selanjutnya"
                   >
                     <ChevronRight className="w-5 h-5" />
                   </button>

@@ -9,35 +9,35 @@ export default function Services() {
   const services = [
     {
       icon: <Camera className="w-10 h-10 text-gold mb-6 group-hover:scale-110 transition-transform duration-500" />,
-      title: "Professional Photography",
-      description: "High-end commercial, corporate, and event photography with meticulous attention to lighting, composition, and detail.",
+      title: "Fotografi Profesional",
+      description: "Fotografi komersial, korporat, dan acara premium dengan perhatian mendetail terhadap pencahayaan, komposisi, dan detail.",
       features: [
-        "Commercial & Product Photography",
-        "Corporate Headshots & Events",
-        "Architectural & Real Estate",
+        "Fotografi Komersial & Produk",
+        "Headshot Korporat & Event",
+        "Arsitektur & Real Estat",
         "Editorial & Fashion"
       ]
     },
     {
       icon: <Film className="w-10 h-10 text-gold mb-6 group-hover:scale-110 transition-transform duration-500" />,
-      title: "Premium Videography",
-      description: "Cinematic films, compelling advertisements, and documentaries shot on industry-standard cinema cameras.",
+      title: "Videografi Premium",
+      description: "Film sinematik, iklan yang memukau, dan dokumenter yang direkam menggunakan kamera sinema berstandar industri.",
       features: [
-        "Brand Films & Commercials",
-        "Documentary Production",
-        "Event Highlight Reels",
-        "Music Videos"
+        "Iklan & Company Profile",
+        "Produksi Film Dokumenter",
+        "Video Highlight Event",
+        "Video Musik"
       ]
     },
     {
       icon: <Plane className="w-10 h-10 text-gold mb-6 group-hover:scale-110 transition-transform duration-500" />,
-      title: "Drone & Aerial",
-      description: "Breathtaking aerial cinematography and FPV drone operations pushing the boundaries of visual perspective.",
+      title: "Sinematik Drone & Udara",
+      description: "Sinematografi udara yang menakjubkan dan operasi drone FPV yang mendorong batas perspektif visual.",
       features: [
-        "Cinematic Aerial Landscapes",
+        "Lanskap Sinematik Udara",
         "FPV Action Tracking",
-        "Aerial Mapping & Survey",
-        "Real Estate Fly-throughs"
+        "Pemetaan & Survei Udara",
+        "Video Tur Real Estat"
       ]
     }
   ];
@@ -52,16 +52,16 @@ export default function Services() {
           <div className="flex items-center justify-center mb-4">
             <div className="section-divider mr-4" />
             <span className="text-gold font-bold tracking-widest uppercase text-sm">
-              Our Expertise
+              Keahlian Kami
             </span>
             <div className="section-divider ml-4" />
           </div>
           
           <h2 className="text-4xl md:text-5xl font-heading font-bold text-text-primary mb-6">
-            Comprehensive <span className="text-gradient-gold">Production Services</span>
+            Layanan <span className="text-gradient-gold">Produksi Komprehensif</span>
           </h2>
           <p className="text-lg text-text-secondary">
-            From concept to final grade, we deliver end-to-end visual solutions tailored to elevate your brand's narrative.
+            Dari konsep hingga color grading akhir, kami menghadirkan solusi visual menyeluruh yang dirancang untuk mengangkat narasi brand Anda.
           </p>
         </div>
 

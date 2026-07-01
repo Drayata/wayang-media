@@ -35,7 +35,7 @@ export default function Footer() {
               WAYANG<span className="text-gold">MEDIA</span>
             </a>
             <p className="text-text-secondary text-sm leading-relaxed mb-8 pr-4">
-              Premium video production house specializing in cinematic storytelling through photography, videography, and cutting-edge drone operations.
+              Production house video premium yang berspesialisasi dalam penceritaan sinematik melalui fotografi, videografi, dan operasi drone mutakhir.
             </p>
             <div className="flex space-x-4">
               <a href="#" aria-label="Instagram" className="w-10 h-10 rounded-full bg-surface flex items-center justify-center text-text-secondary hover:text-gold hover:bg-gold/10 transition-colors">
@@ -55,43 +55,43 @@ export default function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h4 className="text-lg font-heading font-bold text-text-primary mb-6">Quick Links</h4>
+            <h4 className="text-lg font-heading font-bold text-text-primary mb-6">Tautan Cepat</h4>
             <ul className="space-y-3">
-              <li><a href="#about" className="text-text-secondary hover:text-gold transition-colors text-sm">About Us</a></li>
-              <li><a href="#portfolio" className="text-text-secondary hover:text-gold transition-colors text-sm">Our Portfolio</a></li>
-              <li><a href="#services" className="text-text-secondary hover:text-gold transition-colors text-sm">Services & Pricing</a></li>
-              <li><a href="#testimonials" className="text-text-secondary hover:text-gold transition-colors text-sm">Client Testimonials</a></li>
+              <li><a href="#about" className="text-text-secondary hover:text-gold transition-colors text-sm">Tentang Kami</a></li>
+              <li><a href="#portfolio" className="text-text-secondary hover:text-gold transition-colors text-sm">Portofolio Kami</a></li>
+              <li><a href="#services" className="text-text-secondary hover:text-gold transition-colors text-sm">Layanan</a></li>
+              <li><a href="#testimonials" className="text-text-secondary hover:text-gold transition-colors text-sm">Testimoni Klien</a></li>
             </ul>
           </div>
 
           {/* Services */}
           <div>
-            <h4 className="text-lg font-heading font-bold text-text-primary mb-6">Services</h4>
+            <h4 className="text-lg font-heading font-bold text-text-primary mb-6">Layanan</h4>
             <ul className="space-y-3">
-              <li><a href="#services" className="text-text-secondary hover:text-gold transition-colors text-sm">Commercial Photography</a></li>
-              <li><a href="#services" className="text-text-secondary hover:text-gold transition-colors text-sm">Corporate Videography</a></li>
-              <li><a href="#services" className="text-text-secondary hover:text-gold transition-colors text-sm">Drone & Aerial Mapping</a></li>
-              <li><a href="#services" className="text-text-secondary hover:text-gold transition-colors text-sm">Event Documentation</a></li>
+              <li><a href="#services" className="text-text-secondary hover:text-gold transition-colors text-sm">Fotografi Komersial</a></li>
+              <li><a href="#services" className="text-text-secondary hover:text-gold transition-colors text-sm">Videografi Korporat</a></li>
+              <li><a href="#services" className="text-text-secondary hover:text-gold transition-colors text-sm">Pemetaan & Drone</a></li>
+              <li><a href="#services" className="text-text-secondary hover:text-gold transition-colors text-sm">Dokumentasi Acara</a></li>
             </ul>
           </div>
 
           {/* Newsletter */}
           <div>
-            <h4 className="text-lg font-heading font-bold text-text-primary mb-6">Newsletter</h4>
-            <p className="text-text-secondary text-sm mb-4">Subscribe to get the latest updates on our projects and production tips.</p>
+            <h4 className="text-lg font-heading font-bold text-text-primary mb-6">Berlangganan Info</h4>
+            <p className="text-text-secondary text-sm mb-4">Berlangganan untuk mendapatkan pembaruan terbaru tentang proyek dan tips produksi kami.</p>
             <form className="flex">
               <input 
                 type="email" 
-                placeholder="Email address" 
+                placeholder="Alamat email" 
                 required
                 className="w-full bg-surface border border-border border-r-0 rounded-l-sm px-4 py-2 text-sm text-text-primary focus:outline-none focus:border-gold focus:ring-0"
               />
               <button 
                 type="submit" 
                 className="bg-gold hover:bg-gold-light text-background font-bold px-4 rounded-r-sm transition-colors"
-                aria-label="Subscribe"
+                aria-label="Berlangganan"
               >
-                Join
+                Daftar
               </button>
             </form>
           </div>
@@ -100,16 +100,16 @@ export default function Footer() {
 
         <div className="pt-8 border-t border-border flex flex-col md:flex-row justify-between items-center">
           <p className="text-text-muted text-sm mb-4 md:mb-0">
-            &copy; {new Date().getFullYear()} Wayang Media. All rights reserved.
+            &copy; {new Date().getFullYear()} Wayang Media. Hak Cipta Dilindungi.
           </p>
           <div className="flex items-center space-x-6 text-sm text-text-muted">
-            <a href="#" className="hover:text-text-secondary transition-colors">Privacy Policy</a>
-            <a href="#" className="hover:text-text-secondary transition-colors">Terms of Service</a>
+            <a href="#" className="hover:text-text-secondary transition-colors">Kebijakan Privasi</a>
+            <a href="#" className="hover:text-text-secondary transition-colors">Syarat Ketentuan</a>
             
             <button 
               onClick={scrollToTop}
               className="ml-4 flex items-center justify-center w-8 h-8 rounded-full bg-surface hover:bg-gold/20 hover:text-gold transition-colors group"
-              aria-label="Back to top"
+              aria-label="Kembali ke atas"
             >
               <ArrowUp className="w-4 h-4 group-hover:-translate-y-1 transition-transform" />
             </button>
